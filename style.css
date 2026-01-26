@@ -164,6 +164,27 @@ body {
     .bottle {
         width: 260px;
     }
+    .brand-text {
+        white-space: normal;
+        font-size: 64px;
+        line-height: 1.1;
+        padding: 0 16px;
+    }
+    .scene {
+        height: auto;
+        min-height: 420px;
+    }
+     .section-dark,
+    .section-light {
+        padding: 60px 20px;
+    }
+
+    .vision {
+        font-size: 32px;      
+        white-space: normal;  
+        line-height: 1.2;
+        padding: 0 20px;      
+    }
 }
 
 /* ================= SECTIONS ================= */
@@ -223,9 +244,10 @@ body {
     font-size: 14px;
 }
 
-.vision{
+.vision {
+    font-size: clamp(32px, 6vw, 72px);
     text-align: center;
-    padding-bottom: 30px;
-    font-size: 72px;
-    font-family: "Special Gothic Expanded One", sans-serif;;
+    line-height: 1.2;
+    padding: 0 16px 30px;
+    font-family: "Special Gothic Expanded One", sans-serif;
 }
